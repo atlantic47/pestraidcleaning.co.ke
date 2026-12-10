@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Pestraid Cleaning Kenya",
-  description: "Terms of Service for Pestraid Cleaning Kenya cleaning services.",
+  title: "Terms of Service",
+  description: "Terms of Service for Pestraid Cleaning, a Pestraid Kenya service.",
+  alternates: { canonical: "https://pestraidcleaning.co.ke/terms" },
 };
 
 export default function TermsPage() {

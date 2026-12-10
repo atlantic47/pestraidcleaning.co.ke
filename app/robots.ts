@@ -6,7 +6,8 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/_next/"],
+        // /_next/ must stay crawlable: it holds the CSS and JS Google needs to render pages.
+        disallow: ["/api/"],
       },
     ],
     sitemap: "https://pestraidcleaning.co.ke/sitemap.xml",

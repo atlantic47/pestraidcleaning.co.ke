@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { blogPosts } from "@/lib/blogData";
 
 export const metadata: Metadata = {
-  title: "Cleaning Tips & Blog | Pestraid Cleaning Kenya",
+  title: "Cleaning Tips & Blog",
   description:
     "Expert cleaning tips, guides, and advice for Nairobi homes and offices. Learn the best cleaning practices from Pestraid Cleaning Kenya's professional team.",
   alternates: { canonical: "https://pestraidcleaning.co.ke/blog" },

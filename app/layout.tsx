@@ -22,13 +22,13 @@ export const metadata: Metadata = {
 
   /* ── Titles ── */
   title: {
-    default: "Pestraid Cleaning Kenya | Professional Cleaning Services Nairobi",
-    template: "%s | Pestraid Cleaning Kenya",
+    default: "Pestraid Cleaning | Professional Cleaning Services Nairobi",
+    template: "%s | Pestraid Cleaning",
   },
 
   /* ── Description ── */
   description:
-    "Pestraid Cleaning Kenya offers professional cleaning services across Nairobi - home cleaning, office cleaning, carpet & sofa cleaning, post-construction cleaning and deep cleaning. Part of Pestraid Kenya Group. Call 0710907628 for a free quote!",
+    "Professional cleaning services across Nairobi: home, office, carpet & sofa, post-construction and deep cleaning. Pestraid Cleaning is a Pestraid Kenya service. Call 0710 907 628, open 24 hours.",
 
   /* ── Keywords ── */
   keywords: [
@@ -55,9 +55,8 @@ export const metadata: Metadata = {
   ],
 
   /* ── Authorship ── */
-  authors: [{ name: "Pestraid Cleaning Kenya", url: "https://pestraidcleaning.co.ke" }],
-  creator: "Pestraid Kenya Group",
-  publisher: "Pestraid Kenya Group",
+  applicationName: "Pestraid Cleaning",
+  publisher: "Pestraid Kenya",
 
   /* ── Icons ── */
   icons: {
@@ -97,10 +96,10 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_KE",
     url: "https://pestraidcleaning.co.ke",
-    siteName: "Pestraid Cleaning Kenya",
-    title: "Pestraid Cleaning Kenya | Professional Cleaning Services Nairobi",
+    siteName: "Pestraid Cleaning",
+    title: "Pestraid Cleaning | Professional Cleaning Services Nairobi",
     description:
-      "Professional cleaning services in Nairobi - home, office, carpet & post-construction cleaning. Part of Pestraid Kenya Group. Call 0710 907 628.",
+      "Professional cleaning services in Nairobi - home, office, carpet & post-construction cleaning. A Pestraid Kenya service. Call 0710 907 628.",
     images: [
       {
         url: "https://pestraidcleaning.co.ke/hero-banner.jpg",
@@ -115,18 +114,13 @@ export const metadata: Metadata = {
   /* ── Twitter / X ── */
   twitter: {
     card: "summary_large_image",
-    site: "@PestraidKenya",
-    creator: "@PestraidKenya",
-    title: "Pestraid Cleaning Kenya | Professional Cleaning Services Nairobi",
+    title: "Pestraid Cleaning | Professional Cleaning Services Nairobi",
     description:
-      "Professional cleaning services across Nairobi. Home, office, carpet & deep cleaning. Call 0710907628 for a free quote!",
+      "Professional cleaning services across Nairobi. Home, office, carpet & deep cleaning. Call 0710 907 628 for a free quote.",
     images: ["https://pestraidcleaning.co.ke/hero-banner.jpg"],
   },
 
-  /* ── Canonical ── */
-  alternates: {
-    canonical: "https://pestraidcleaning.co.ke",
-  },
+  /* Canonicals are set per page; a canonical here would leak onto every page. */
 
   /* ── Category ── */
   category: "Cleaning Services",
@@ -151,84 +145,63 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": ["LocalBusiness", "CleaningService"],
-              "@id": "https://pestraidcleaning.co.ke/#business",
-              name: "Pestraid Cleaning Kenya",
-              description:
-                "Professional cleaning services in Nairobi, Kenya - home cleaning, office cleaning, carpet cleaning, sofa cleaning, deep cleaning, and post-construction cleaning. Part of Pestraid Kenya Group.",
-              url: "https://pestraidcleaning.co.ke",
-              logo: "https://pestraidcleaning.co.ke/logo-pestraid.png",
-              image: "https://pestraidcleaning.co.ke/hero-banner.jpg",
-              telephone: "+254710907628",
-              email: "sales@pestraid.co.ke",
-              priceRange: "KSh KSh",
-              currenciesAccepted: "KES",
-              paymentAccepted: "Cash, M-Pesa, Bank Transfer",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Argwings Kodhek Road, Rose Ave",
-                addressLocality: "Nairobi",
-                addressRegion: "Nairobi County",
-                postalCode: "00100",
-                addressCountry: "KE",
-              },
-              geo: {
-                "@type": "GeoCoordinates",
-                latitude: -1.2921,
-                longitude: 36.7960,
-              },
-              openingHoursSpecification: [
+              "@graph": [
                 {
-                  "@type": "OpeningHoursSpecification",
-                  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                  opens: "08:00",
-                  closes: "18:00",
+                  "@type": "LocalBusiness",
+                  "@id": "https://pestraid.co.ke/#business",
+                  name: "Pestraid Kenya",
+                  url: "https://pestraid.co.ke/",
+                  telephone: "+254710907628",
+                  email: "sales@pestraid.co.ke",
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress: "Argwings Kodhek Road, Rose Avenue",
+                    addressLocality: "Nairobi",
+                    addressRegion: "Nairobi County",
+                    addressCountry: "KE",
+                  },
+                  openingHours: "Mo-Su 00:00-23:59",
+                  hasMap: "https://share.google/1MTOyrmW2zB3KfZWp",
                 },
                 {
-                  "@type": "OpeningHoursSpecification",
-                  dayOfWeek: "Saturday",
-                  opens: "08:00",
-                  closes: "15:00",
+                  "@type": "WebSite",
+                  "@id": "https://pestraidcleaning.co.ke/#website",
+                  url: "https://pestraidcleaning.co.ke",
+                  name: "Pestraid Cleaning",
+                  inLanguage: "en-KE",
+                  publisher: { "@id": "https://pestraid.co.ke/#business" },
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://pestraidcleaning.co.ke/#cleaning",
+                  name: "Professional Cleaning Services in Nairobi",
+                  serviceType: "Cleaning",
+                  url: "https://pestraidcleaning.co.ke",
+                  provider: { "@id": "https://pestraid.co.ke/#business" },
+                  areaServed: [
+                    { "@type": "City", name: "Nairobi" },
+                    { "@type": "Place", name: "Kilimani" },
+                    { "@type": "Place", name: "Westlands" },
+                    { "@type": "Place", name: "Karen" },
+                    { "@type": "Place", name: "Lavington" },
+                    { "@type": "Place", name: "Parklands" },
+                    { "@type": "Place", name: "Lang'ata" },
+                    { "@type": "Place", name: "Upperhill" },
+                  ],
+                  hasOfferCatalog: {
+                    "@type": "OfferCatalog",
+                    name: "Professional Cleaning Services",
+                    itemListElement: [
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Home & House Cleaning", url: "https://pestraidcleaning.co.ke/services#home-cleaning" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Office & Commercial Cleaning", url: "https://pestraidcleaning.co.ke/services#office-cleaning" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Carpet Cleaning", url: "https://pestraidcleaning.co.ke/services#carpet-cleaning" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Sofa & Upholstery Cleaning", url: "https://pestraidcleaning.co.ke/services#sofa-cleaning" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Post-Construction Cleaning", url: "https://pestraidcleaning.co.ke/services#construction-cleaning" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Deep Cleaning", url: "https://pestraidcleaning.co.ke/services#deep-cleaning" } },
+                    ],
+                  },
                 },
               ],
-              areaServed: [
-                { "@type": "City", name: "Nairobi" },
-                { "@type": "Place", name: "Kilimani" },
-                { "@type": "Place", name: "Westlands" },
-                { "@type": "Place", name: "Karen" },
-                { "@type": "Place", name: "Lavington" },
-                { "@type": "Place", name: "Parklands" },
-                { "@type": "Place", name: "Lang'ata" },
-                { "@type": "Place", name: "Upperhill" },
-              ],
-              sameAs: [
-                "https://pestraid.co.ke",
-                "https://www.termitescontrolservices.co.ke",
-              ],
-              parentOrganization: {
-                "@type": "Organization",
-                name: "Pestraid Kenya Group",
-                url: "https://pestraid.co.ke",
-              },
-              hasOfferCatalog: {
-                "@type": "OfferCatalog",
-                name: "Professional Cleaning Services",
-                itemListElement: [
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Home & House Cleaning", url: "https://pestraidcleaning.co.ke/services#home-cleaning" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Office & Commercial Cleaning", url: "https://pestraidcleaning.co.ke/services#office-cleaning" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Carpet Cleaning", url: "https://pestraidcleaning.co.ke/services#carpet-cleaning" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Sofa & Upholstery Cleaning", url: "https://pestraidcleaning.co.ke/services#sofa-cleaning" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Post-Construction Cleaning", url: "https://pestraidcleaning.co.ke/services#construction-cleaning" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Deep Cleaning", url: "https://pestraidcleaning.co.ke/services#deep-cleaning" } },
-                ],
-              },
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "127",
-                bestRating: "5",
-                worstRating: "1",
-              },
             }),
           }}
         />

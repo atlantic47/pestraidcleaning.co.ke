@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Pestraid Cleaning Kenya",
-  description: "Privacy Policy for Pestraid Cleaning Kenya - how we collect, use, and protect your personal data.",
+  title: "Privacy Policy",
+  description: "Privacy Policy for Pestraid Cleaning, a Pestraid Kenya service: how we collect, use, and protect your personal data.",
+  alternates: { canonical: "https://pestraidcleaning.co.ke/privacy-policy" },
 };
 
 export default function PrivacyPolicyPage() {
@@ -23,7 +24,7 @@ export default function PrivacyPolicyPage() {
           <div className="space-y-8 text-gray-600 leading-relaxed">
             <div>
               <h2 className="text-2xl font-bold text-gray-900 font-display mb-3">1. Who We Are</h2>
-              <p>Pestraid Cleaning Kenya is a professional cleaning company based at Argwings Kodhek Road, Rose Ave, Nairobi, Kenya. We are part of the Pestraid Kenya Group. Contact: 0710907628.</p>
+              <p>Pestraid Cleaning is the cleaning service of Pestraid Kenya, based at Argwings Kodhek Road, Rose Avenue, Nairobi, Kenya. Contact: 0710 907 628.</p>
             </div>
             <div>
               <h2 className="text-2xl font-bold text-gray-900 font-display mb-3">2. Information We Collect</h2>

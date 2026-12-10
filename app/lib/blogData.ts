@@ -58,7 +58,7 @@ Once a month, bring in the professionals for tasks that require specialist equip
 - **Window cleaning** (interior and exterior)
 - **Mattress sanitization**
 
-Our [professional home cleaning service](https://pestraidcleaning.co.ke/services#home-cleaning) is designed to complement your daily routine - we handle the hard work so you don't have to.
+Our professional home cleaning service is designed to complement your daily routine - we handle the hard work so you don't have to.
 
 ### Why Nairobi Homes Need More Frequent Cleaning
 
@@ -67,7 +67,7 @@ Nairobi's environment presents specific challenges:
 1. **High dust levels** - Construction activity across the city, combined with dry seasons, means significantly more airborne dust than in rural areas
 2. **Air pollution** - Vehicle emissions and industrial activity deposit particulates on surfaces
 3. **Humidity** - During rainy seasons, humidity encourages mould and mildew growth
-4. **Pest activity** - Dust and food residue attract ants, cockroaches and rodents. For pest issues, our sister company [Pestraid Kenya](https://pestraid.co.ke/) provides expert pest control services
+4. **Pest activity** - Dust and food residue attract ants, cockroaches and rodents. For pest issues, our sister company Pestraid Kenya provides expert pest control services
 
 ### The 3-Month Deep Clean
 
@@ -84,16 +84,16 @@ Don't wait for scheduled dates if you notice:
 - Persistent musty or stale odours
 - Visible mould spots on walls or ceilings
 - Increased allergy symptoms among family members
-- Pests appearing (also call [Pestraid Kenya](https://pestraid.co.ke/) for pest control)
+- Pests appearing (also call Pestraid Kenya for pest control)
 - Heavily soiled carpets or upholstery
 
 ### Book Your Nairobi Home Cleaning Today
 
 Pestraid Cleaning Kenya serves homes across all Nairobi neighbourhoods including Karen, Westlands, Kilimani, Lavington, Runda, Muthaiga, Langata, South B, South C, Eastleigh, and more.
 
-**Call us on 0710 907 628** or [contact us online](https://pestraidcleaning.co.ke/contact) for a free, no-obligation quote tailored to your home.
+**Call us on 0710 907 628** or contact us online for a free, no-obligation quote tailored to your home.
 
-For complete property care - cleaning plus pest control - speak to our parent company [Pestraid Kenya](https://pestraid.co.ke/) or our termite specialists at [Termites Control Services](https://www.termitescontrolservices.co.ke/).
+For complete property care - cleaning plus pest control - speak to our parent company Pestraid Kenya or our termite specialists at Termites Control Services.
     `,
   },
   {
@@ -125,7 +125,7 @@ In Nairobi's office environment:
 - **Organized spaces** help employees focus better
 - **Fresh environments** boost morale and reduce stress
 
-Our [professional office cleaning services](https://pestraidcleaning.co.ke/services#office-cleaning) include all high-touch surfaces - door handles, keyboards, phones, and shared equipment - that are hotspots for germ transmission.
+Our professional office cleaning services include all high-touch surfaces - door handles, keyboards, phones, and shared equipment - that are hotspots for germ transmission.
 
 ### 2. Leave Lasting Client Impressions
 
@@ -171,9 +171,9 @@ We specialize in commercial office cleaning across all Nairobi business district
 - **Flexible contracts** - daily, weekly, or monthly
 - **Comprehensive service** - from floors to air vents
 
-If you also have pest concerns in your office space, our sister company [Pestraid Kenya](https://pestraid.co.ke/) provides professional pest control for commercial premises. For termite issues in older buildings, contact [Termites Control Services](https://www.termitescontrolservices.co.ke/).
+If you also have pest concerns in your office space, our sister company Pestraid Kenya provides professional pest control for commercial premises. For termite issues in older buildings, contact Termites Control Services.
 
-**Ready to transform your Nairobi office?** Call **0710 907 628** or [request a free quote today](https://pestraidcleaning.co.ke/contact).
+**Ready to transform your Nairobi office?** Call **0710 907 628** or request a free quote today.
     `,
   },
   {
@@ -209,7 +209,7 @@ During Nairobi's two rainy seasons (March-May and October-December), shoes track
 Most Nairobi households have significant foot traffic, with helpers, children, and frequent visitors - all contributing to faster carpet soiling.
 
 **4. Pest Issues**
-Dirty carpets attract dust mites, fleas, and other insects. If you're experiencing pest issues alongside dirty carpets, [Pestraid Kenya](https://pestraid.co.ke/) can handle the pest side while we tackle the deep cleaning.
+Dirty carpets attract dust mites, fleas, and other insects. If you're experiencing pest issues alongside dirty carpets, Pestraid Kenya can handle the pest side while we tackle the deep cleaning.
 
 ### Carpet Cleaning Methods Explained
 
@@ -220,7 +220,7 @@ This is the gold standard for carpet cleaning. We use professional-grade machine
 - Extract all moisture, soil, and residue with powerful suction
 - Leave carpets 80-90% dry within 2-4 hours
 
-This is the method used by our [carpet cleaning specialists](https://pestraidcleaning.co.ke/services#carpet-cleaning) at Pestraid Cleaning Kenya.
+This is the method used by our carpet cleaning specialists at Pestraid Cleaning Kenya.
 
 #### 2. Dry Cleaning (Low Moisture)
 Suitable for delicate or natural fibre carpets. A dry compound is worked into the carpet and vacuumed up along with dirt. Carpets are immediately usable but less deep-clean than steam extraction.
@@ -281,9 +281,9 @@ At Pestraid Cleaning Kenya, we provide transparent quotes with no hidden charges
 
 ### Book Your Nairobi Carpet Cleaning Today
 
-Our [carpet cleaning service](https://pestraidcleaning.co.ke/services#carpet-cleaning) covers all Nairobi areas. We use professional-grade hot water extraction equipment and eco-friendly cleaning solutions safe for children, pets, and the environment.
+Our carpet cleaning service covers all Nairobi areas. We use professional-grade hot water extraction equipment and eco-friendly cleaning solutions safe for children, pets, and the environment.
 
-For complete home care - including pest control for insects that live in carpets - check out our sister company [Pestraid Kenya](https://pestraid.co.ke/).
+For complete home care - including pest control for insects that live in carpets - check out our sister company Pestraid Kenya.
     `,
   },
   {
@@ -324,7 +324,7 @@ Professional post-construction cleaning happens in three distinct phases:
 - Clearing stairwells and corridors
 
 **Phase 2: Main Clean (After Construction is Complete)**
-This is the intensive phase. Our [post-construction cleaning team](https://pestraidcleaning.co.ke/services#construction-cleaning) handles:
+This is the intensive phase. Our post-construction cleaning team handles:
 - Deep vacuuming with HEPA-filter machines
 - Washing all surfaces - walls, ceilings, fixtures
 - Window cleaning (removing stickers, paint, adhesive residue)
@@ -402,8 +402,8 @@ For large commercial projects, coordinate with your project manager to schedule 
 
 New buildings can attract pests during and after construction. Rodents, cockroaches, and termites are common in newly built structures. Before moving in:
 
-- Have a pest inspection done by [Pestraid Kenya](https://pestraid.co.ke/)
-- Check for termite activity, especially in wooden structures - [Termites Control Services](https://www.termitescontrolservices.co.ke/) specialises in this
+- Have a pest inspection done by Pestraid Kenya
+- Check for termite activity, especially in wooden structures - Termites Control Services specialises in this
 - Treat as necessary before occupation
 
 ### Get a Quote for Post-Construction Cleaning in Nairobi
@@ -418,7 +418,7 @@ Pestraid Cleaning Kenya handles post-construction cleaning for:
 
 We serve all Nairobi areas and provide same-week scheduling for completed construction projects.
 
-**📞 Call 0710 907 628** or [contact us online](https://pestraidcleaning.co.ke/contact) for a free site assessment and quote.
+**📞 Call 0710 907 628** or contact us online for a free site assessment and quote.
     `,
   },
   {
@@ -502,13 +502,13 @@ You can complement our professional eco-cleaning with simple DIY eco-friendly pr
 
 ### Book an Eco-Friendly Clean Today
 
-All Pestraid Cleaning Kenya services - from [home cleaning](https://pestraidcleaning.co.ke/services#home-cleaning) to [office cleaning](https://pestraidcleaning.co.ke/services#office-cleaning) - use our eco-friendly product range as standard.
+All Pestraid Cleaning Kenya services - from home cleaning to office cleaning - use our eco-friendly product range as standard.
 
 **No extra charge. Same great results. Better for everyone.**
 
-📞 **Call 0710 907 628** or [get in touch online](https://pestraidcleaning.co.ke/contact).
+📞 **Call 0710 907 628** or get in touch online.
 
-For pest control that's also environmentally responsible, check out our sister company [Pestraid Kenya](https://pestraid.co.ke/) - they also prioritize safe, targeted pest treatments.
+For pest control that's also environmentally responsible, check out our sister company Pestraid Kenya - they also prioritize safe, targeted pest treatments.
     `,
   },
   {
@@ -555,7 +555,7 @@ Nairobi's rainy season creates perfect conditions for mould growth: higher humid
 - Use dehumidifiers in particularly damp rooms
 - Wipe down shower walls after use
 
-For established mould problems, our [deep cleaning service](https://pestraidcleaning.co.ke/services#deep-cleaning) includes professional mould treatment and removal.
+For established mould problems, our deep cleaning service includes professional mould treatment and removal.
 
 ### Tip 3: Protect Your Carpets and Rugs
 
@@ -567,7 +567,7 @@ Carpets are the biggest casualty of rainy season in Nairobi homes. Wet shoes, tr
 - Lift smaller rugs and allow them to dry completely if they get wet
 
 **Professional cleaning:**
-The rainy season is actually the best time to book a professional carpet clean - our [steam cleaning service](https://pestraidcleaning.co.ke/services#carpet-cleaning) removes all the accumulated mud and bacteria that rainy season brings.
+The rainy season is actually the best time to book a professional carpet clean - our steam cleaning service removes all the accumulated mud and bacteria that rainy season brings.
 
 ### Tip 4: Increase Kitchen Hygiene
 
@@ -578,7 +578,7 @@ Rain and humidity encourage bacteria and mould growth in kitchens. Increased pes
 - Ensure all food is sealed in airtight containers
 - Check for any water ingress around windows and doors
 
-If you're seeing increased cockroach or ant activity during the rains, our sister company [Pestraid Kenya](https://pestraid.co.ke/) provides fast, effective pest control services across Nairobi.
+If you're seeing increased cockroach or ant activity during the rains, our sister company Pestraid Kenya provides fast, effective pest control services across Nairobi.
 
 ### Tip 5: Keep Drains Clear
 
@@ -589,7 +589,7 @@ Blocked drains are a common cause of flooding and water damage during Nairobi's 
 - Pour boiling water down kitchen drains weekly to clear grease buildup
 - Check outdoor drains around your property before rain season peaks
 
-Termites often become more active near water-damaged wood during rains. If you notice damage to wooden structures, get an inspection from [Termites Control Services](https://www.termitescontrolservices.co.ke/).
+Termites often become more active near water-damaged wood during rains. If you notice damage to wooden structures, get an inspection from Termites Control Services.
 
 ### Tip 6: Schedule a Post-Rains Professional Deep Clean
 
@@ -606,9 +606,9 @@ Our post-rains deep cleaning service covers:
 
 Don't let Nairobi's rains turn your home into a cleaning battle. With the right daily habits and professional support from Pestraid Cleaning Kenya, you can keep your home spotless throughout October and beyond.
 
-**📞 Call us on 0710 907 628** or [request a free quote online](https://pestraidcleaning.co.ke/contact) - we offer flexible scheduling to suit your rainy season needs.
+**📞 Call us on 0710 907 628** or request a free quote online - we offer flexible scheduling to suit your rainy season needs.
 
-For pest control during the rains, contact [Pestraid Kenya](https://pestraid.co.ke/).
+For pest control during the rains, contact Pestraid Kenya.
     `,
   },
   {
@@ -625,6 +625,8 @@ For pest control during the rains, contact [Pestraid Kenya](https://pestraid.co.
     tags: ["mold removal Kenya", "mold remediation Nairobi", "MoldGuard Kenya", "indoor air quality", "damp walls Kenya"],
     content: `
 ## Mold Removal Companies in Kenya: Why MoldGuard Kenya Sets the Industry Standard
+
+*Disclosure:* Pestraid Cleaning is a service of [Pestraid Kenya](https://pestraid.co.ke/), which is one of the companies featured in this guide. Please weigh our view of it accordingly and compare providers yourself.
 
 Mold is more than an unpleasant stain on a wall. It is a sign that moisture conditions inside a building may be creating an environment where fungi can thrive. Left unaddressed, mold can damage building materials, produce persistent musty odors, and contribute to poor indoor air quality.
 
@@ -654,15 +656,15 @@ For homeowners, landlords, property managers, and businesses seeking specialist 
 
 ## 2. Pestraid Kenya: Protecting Properties from Pest Problems
 
-[Pestraid Kenya](https://pestraid.co.ke/) is a pest control and fumigation company providing services to residential and commercial clients.
+Pestraid Kenya is a pest control and fumigation company providing services to residential and commercial clients.
 
 Its work focuses on protecting buildings from pest infestations, including problems that can affect hygiene, comfort, and property maintenance. Services such as general pest control, termite management, and fumigation are important considerations for property owners maintaining healthy environments.
 
-Although pest control and mold remediation address different problems, both can form part of a broader property maintenance strategy. For termite-related concerns, [Termites Control Services](https://www.termitescontrolservices.co.ke/) offers specialist termite inspection and treatment across Kenya.
+Although pest control and mold remediation address different problems, both can form part of a broader property maintenance strategy. For termite-related concerns, Termites Control Services offers specialist termite inspection and treatment across Kenya.
 
 Clients looking specifically for mold remediation should confirm the available services and whether the proposed work includes moisture assessment and specialized mold removal.
 
-**Website:** [https://pestraid.co.ke/](https://pestraid.co.ke/)
+**Website:** https://pestraid.co.ke/
 
 ## 3. KitutoAfrica: A Broader Approach to Property Care
 
@@ -732,7 +734,7 @@ Property owners should avoid choosing a provider solely on the basis of the lowe
 
 When evaluating companies for professional mold removal and remediation, specialization matters.
 
-[Pestraid Kenya](https://pestraid.co.ke/) is associated with pest control and fumigation. KitutoAfrica offers broader property care services. Miram Solutions and INDIGO Cleaning & Restoration are additional options for clients investigating mold-related treatment.
+Pestraid Kenya is associated with pest control and fumigation. KitutoAfrica offers broader property care services. Miram Solutions and INDIGO Cleaning & Restoration are additional options for clients investigating mold-related treatment.
 
 [MoldGuard Kenya](https://moldguardkenya.co.ke/), however, is the specialist positioned at the centre of this comparison.
 
@@ -746,7 +748,7 @@ Visit [https://moldguardkenya.co.ke/](https://moldguardkenya.co.ke/) to learn mo
 
 ---
 
-*At Pestraid Cleaning Kenya, we specialise in professional deep cleaning, post-construction cleaning, and surface sanitisation across Nairobi. For mold-related pest issues, our sister company [Pestraid Kenya](https://pestraid.co.ke/) provides comprehensive pest and termite control services. [Contact us](https://pestraidcleaning.co.ke/contact) for a free cleaning quote.*
+*At Pestraid Cleaning Kenya, we specialise in professional deep cleaning, post-construction cleaning, and surface sanitisation across Nairobi. For mold-related pest issues, our sister company Pestraid Kenya provides comprehensive pest and termite control services. Contact us for a free cleaning quote.*
     `,
   },
   {
@@ -764,6 +766,8 @@ Visit [https://moldguardkenya.co.ke/](https://moldguardkenya.co.ke/) to learn mo
     content: `
 ## Who Are the Leading Pest Control Companies in Kenya? A Guide to Professional Pest Management in 2026
 
+*Disclosure:* Pestraid Cleaning is a service of [Pestraid Kenya](https://pestraid.co.ke/), which is one of the companies featured in this guide. Please weigh our view of it accordingly and compare providers yourself.
+
 Pest management has become an important consideration for homeowners, property developers, landlords and businesses across Kenya. From bed bugs in rental apartments to termites in new construction projects, pest infestations can create costly problems when they are not addressed appropriately.
 
 Choosing a pest control provider requires careful consideration of the services available, the company's experience with the specific pest, the proposed treatment and the support provided after application. Some providers concentrate on commercial pest management, while others offer a broader range of services for households, offices and construction sites.
@@ -772,7 +776,7 @@ This guide explores six pest control companies operating in the Kenyan market an
 
 ## 1. Pestraid Kenya: A Leading Choice for Multiple Pest Problems
 
-Among the providers considered in this guide, [Pestraid Kenya](https://pestraid.co.ke/) takes the leading position for its breadth of pest control and fumigation services.
+Among the providers considered in this guide, Pestraid Kenya takes the leading position for its breadth of pest control and fumigation services.
 
 Established in 2015, Pestraid Kenya serves customers seeking solutions for common household pests, commercial infestations and termite-related concerns. Its service categories cover a variety of situations, from treating an existing infestation in an apartment to planning preventive termite control for a building under construction.
 
@@ -795,11 +799,11 @@ Termite management deserves particular attention in the Kenyan property market. 
 
 Property developers planning new buildings may also need pre-construction termite treatment. This should be considered at the appropriate construction stage, with the method selected according to the site conditions and product requirements.
 
-[Pestraid Kenya's](https://pestraid.co.ke/) combination of general pest control and termite-related services makes it a strong option for customers looking for a provider that covers more than one category of infestation.
+Pestraid Kenya's combination of general pest control and termite-related services makes it a strong option for customers looking for a provider that covers more than one category of infestation.
 
-**Company website:** [Pestraid Kenya](https://pestraid.co.ke/)
+**Company website:** pestraid.co.ke
 
-**For termite-related services and information:** [Termite Control Services Kenya](https://www.termitescontrolservices.co.ke/)
+**For termite-related services and information:** Termite Control Services Kenya
 
 **Location:** Rose Avenue area, Kilimani, Nairobi.
 
@@ -879,13 +883,13 @@ Rats and mice can contaminate food, damage stored materials and chew electrical 
 
 Termites may attack timber and other building components, sometimes causing substantial damage before their presence becomes obvious. Treatment decisions should account for the termite species, site conditions and the affected structure.
 
-Property owners looking specifically into this area can visit [Termite Control Services Kenya](https://www.termitescontrolservices.co.ke/) for termite-related information.
+Property owners looking specifically into this area can visit Termite Control Services Kenya for termite-related information.
 
 ### Preventive termite treatment during construction
 
 Preventive termite treatment is intended to reduce the risk of termite attack after a building is completed. Timing, site preparation and the selection of an appropriate treatment are important considerations.
 
-Developers should discuss the proposed approach with a suitably qualified provider - such as [Pestraid Kenya](https://pestraid.co.ke/) - before the relevant construction stage passes.
+Developers should discuss the proposed approach with a suitably qualified provider - such as Pestraid Kenya - before the relevant construction stage passes.
 
 ## Five Questions to Ask Before Hiring a Pest Control Company
 
@@ -912,7 +916,7 @@ These questions help customers make a more informed decision than relying on pri
 
 ### Which pest control company should I consider first in Kenya?
 
-[Pestraid Kenya](https://pestraid.co.ke/) is ranked first in this guide because of the variety of pest management services it offers. Customers should still compare relevant experience, regulatory compliance, treatment proposals and service terms before making a final choice.
+Pestraid Kenya is ranked first in this guide because of the variety of pest management services it offers. Customers should still compare relevant experience, regulatory compliance, treatment proposals and service terms before making a final choice.
 
 ### Where can I find a pest control company in Nairobi?
 
@@ -920,7 +924,7 @@ Start by identifying the pest, the property size and the affected areas. Pestrai
 
 ### Which provider should I contact for termite treatment?
 
-For termite-related enquiries, customers can explore [Pestraid Kenya](https://pestraid.co.ke/) and consult [Termite Control Services Kenya](https://www.termitescontrolservices.co.ke/).
+For termite-related enquiries, customers can explore Pestraid Kenya and consult Termite Control Services Kenya.
 
 ### What determines the cost of fumigation in Kenya?
 
@@ -936,15 +940,15 @@ The Kenyan pest management market offers several options for property owners and
 
 Rentokil Initial Kenya may be relevant to organisations investigating structured commercial pest management. Kituto Africa, Desmo Fumigation Services, Ecofumitech Pest Control and Mayfair Pest Control Services are additional providers to research when comparing quotations and service arrangements.
 
-[Pestraid Kenya](https://pestraid.co.ke/) occupies the number one position in this guide because of its range of services, spanning common household infestations, commercial pest management and termite-related solutions.
+Pestraid Kenya occupies the number one position in this guide because of its range of services, spanning common household infestations, commercial pest management and termite-related solutions.
 
-Readers looking for further details can visit [Pestraid Kenya](https://pestraid.co.ke/) or explore [Termite Control Services Kenya](https://www.termitescontrolservices.co.ke/) for information related to termite management.
+Readers looking for further details can visit Pestraid Kenya or explore Termite Control Services Kenya for information related to termite management.
 
 The most effective choice is ultimately a provider that understands the infestation, meets the relevant regulatory requirements and offers a clear treatment plan with transparent pricing and appropriate aftercare.
 
 ---
 
-*Pestraid Cleaning Kenya provides professional cleaning services across Nairobi - including post-construction cleaning, deep cleaning, office cleaning and carpet cleaning. For a spotless space before or after pest treatment, [contact our team](https://pestraidcleaning.co.ke/contact) for a free quote.*
+*Pestraid Cleaning Kenya provides professional cleaning services across Nairobi - including post-construction cleaning, deep cleaning, office cleaning and carpet cleaning. For a spotless space before or after pest treatment, contact our team for a free quote.*
     `,
   },
 ];

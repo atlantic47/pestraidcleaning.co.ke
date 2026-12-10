@@ -41,7 +41,7 @@ export default function Navbar() {
             {/* Real logo - inverted to white when on dark hero, normal on white navbar */}
             <Image
               src="/logo-pestraid.png"
-              alt="Pestraid Cleaning Kenya logo"
+              alt="Pestraid Cleaning"
               width={160}
               height={52}
               priority

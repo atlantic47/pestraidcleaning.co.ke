@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cleaning Services Nairobi | Pestraid Cleaning Kenya",
+  title: "Cleaning Services Nairobi",
   description:
     "Explore all professional cleaning services by Pestraid Cleaning Kenya - home cleaning, office cleaning, carpet & sofa cleaning, post-construction cleaning, and deep cleaning in Nairobi.",
   alternates: { canonical: "https://pestraidcleaning.co.ke/services" },

@@ -81,7 +81,7 @@ export default function ContactPage() {
                 {
                   icon: "📍",
                   label: "Our Office",
-                  value: "Argwings Kodhek Road, Rose Ave, Nairobi, Kenya",
+                  value: "Argwings Kodhek Road, Rose Avenue, Nairobi, Kenya",
                   href: "https://maps.google.com/?q=Argwings+Kodhek+Road+Nairobi",
                 },
                 {
@@ -99,7 +99,7 @@ export default function ContactPage() {
                 {
                   icon: "⏰",
                   label: "Working Hours",
-                  value: "Mon-Fri: 8am-6pm | Sat: 8am-3pm",
+                  value: "Open 24 hours, 7 days",
                   href: null,
                 },
               ].map((item) => (

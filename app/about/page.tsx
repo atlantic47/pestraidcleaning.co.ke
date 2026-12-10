@@ -3,9 +3,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Pestraid Cleaning Kenya",
+  title: "About Us | A Pestraid Kenya Service",
   description:
-    "Learn about Pestraid Cleaning Kenya - a proud member of the Pestraid Kenya Group. Professional cleaning services in Nairobi since 2018. Our mission, values, and team.",
+    "Pestraid Cleaning is the cleaning service of Pestraid Kenya. Professional cleaning services in Nairobi since 2018. Our mission, values, and team.",
   alternates: { canonical: "https://pestraidcleaning.co.ke/about" },
 };
 
@@ -24,7 +24,7 @@ const values = [
 ];
 
 const milestones = [
-  { year: "2018", event: "Pestraid Cleaning founded as a division of Pestraid Kenya Group" },
+  { year: "2018", event: "Pestraid Cleaning founded as a division of Pestraid Kenya" },
   { year: "2019", event: "Expanded to commercial office cleaning across Westlands and CBD" },
   { year: "2020", event: "Launched carpet & upholstery specialist cleaning service" },
   { year: "2021", event: "Surpassed 200 satisfied clients milestone" },
@@ -48,7 +48,7 @@ export default function AboutPage() {
             Cleaning Nairobi, <span style={{ color: "#f9c923" }}>One Space</span> at a Time
           </h1>
           <p className="text-xl text-green-100 max-w-2xl mx-auto">
-            Part of the trusted Pestraid Kenya Group - delivering professional,
+            A Pestraid Kenya service - delivering professional,
             eco-friendly cleaning services since 2018.
           </p>
         </div>
@@ -64,10 +64,9 @@ export default function AboutPage() {
             </h2>
             <div className="space-y-4 text-gray-500 leading-relaxed">
               <p>
-                Pestraid Cleaning Kenya was established as a natural extension of
-                the <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="text-brand-green font-semibold hover:underline">Pestraid Kenya Group</a> - a group already deeply
-                trusted across Nairobi for expert pest control and{" "}
-                <a href="https://www.termitescontrolservices.co.ke/" target="_blank" rel="noopener noreferrer" className="text-brand-green font-semibold hover:underline">termite control services</a>.
+                Pestraid Cleaning was established as a natural extension of{" "}
+                <a href="https://pestraid.co.ke/" className="text-brand-green font-semibold hover:underline">Pestraid Kenya</a>, a company already
+                trusted across Nairobi for pest control and termite treatment. It is not a separate company: the same team, office and phone line serve both.
               </p>
               <p>
                 We recognised that clean, healthy spaces go hand-in-hand with
@@ -210,9 +209,9 @@ export default function AboutPage() {
             Visit Our Nairobi Office
           </h2>
           <p className="text-gray-500 mb-8">
-            <strong>Argwings Kodhek Road, Rose Ave, Nairobi, Kenya</strong>
+            <strong>Argwings Kodhek Road, Rose Avenue, Nairobi, Kenya</strong>
             <br />
-            Mon-Fri: 8am-6pm &nbsp;|&nbsp; Saturday: 8am-3pm
+            Open 24 hours, 7 days
           </p>
           <div className="rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
             <iframe

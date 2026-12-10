@@ -4,10 +4,9 @@ import type { Metadata } from "next";
 import { blogPosts } from "@/lib/blogData";
 
 export const metadata: Metadata = {
-  title:
-    "Pestraid Cleaning Kenya | Professional Cleaning Services Nairobi #1",
+  title: { absolute: "Pestraid Cleaning | Professional Cleaning Services in Nairobi" },
   description:
-    "Pestraid Cleaning Kenya - Nairobi's top-rated professional cleaning company. Expert home cleaning, office cleaning, carpet cleaning, sofa cleaning, deep cleaning & post-construction cleaning. Serving Kilimani, Westlands, Karen, Lavington & all Nairobi areas. Call 0710 907 628 for a FREE quote today!",
+    "Pestraid Cleaning, a Pestraid Kenya service: professional cleaning in Nairobi. Expert home cleaning, office cleaning, carpet cleaning, sofa cleaning, deep cleaning & post-construction cleaning. Serving Kilimani, Westlands, Karen, Lavington & all Nairobi areas. Call 0710 907 628 for a FREE quote today!",
   keywords: [
     "cleaning services Nairobi",
     "professional house cleaning Nairobi",
@@ -284,8 +283,8 @@ export default function HomePage() {
               <div className="space-y-4 text-gray-600 leading-relaxed text-base">
                 <p>
                   <strong className="text-gray-900">Pestraid Cleaning Kenya</strong> is a professional cleaning company based on{" "}
-                  <strong>Argwings Kodhek Road, Rose Ave, Nairobi</strong>, proudly part of the{" "}
-                  <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="text-brand-green font-semibold hover:underline">Pestraid Kenya Group</a>.
+                  <strong>Argwings Kodhek Road, Rose Avenue, Nairobi</strong>, proudly part of the{" "}
+                  Pestraid Kenya.
                   Since 2018, we have been delivering exceptional cleaning services to homes, offices, and commercial properties across all Nairobi neighbourhoods.
                 </p>
                 <p>
@@ -636,13 +635,13 @@ export default function HomePage() {
       {/* ─── SISTER COMPANIES ─── */}
       <section id="related-services" className="py-16 bg-brand-green-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center">
-          <p className="text-brand-green-dark font-semibold mb-3 uppercase text-sm tracking-widest">Part of Pestraid Kenya Group</p>
+          <p className="text-brand-green-dark font-semibold mb-3 uppercase text-sm tracking-widest">A Pestraid Kenya service</p>
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 font-display">
-            Complete Property Care - Our Sister Companies
+            Pest Control from Pestraid Kenya
           </h2>
           <p className="text-gray-500 mb-10 max-w-2xl mx-auto text-sm leading-relaxed">
-            Beyond cleaning, Pestraid Kenya Group offers comprehensive property protection services.
-            Our sister brands handle pest control, fumigation and specialist termite management across Kenya.
+            Pestraid Cleaning is a Pestraid Kenya service. For pest control, fumigation and termite
+            treatment, the same company and phone line can help.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <a
@@ -656,19 +655,6 @@ export default function HomePage() {
                 <h3 className="font-bold text-gray-900 font-display group-hover:text-brand-green transition-colors">Pestraid Kenya</h3>
                 <p className="text-gray-500 text-sm">Pest control, fumigation &amp; bed bug treatment</p>
                 <span className="text-brand-green text-xs font-semibold">pestraid.co.ke →</span>
-              </div>
-            </a>
-            <a
-              href="https://www.termitescontrolservices.co.ke/"
-              target="_blank" rel="noopener noreferrer"
-              id="home-termites-link"
-              className="group flex items-center gap-4 bg-white rounded-2xl p-5 shadow-md hover:shadow-xl transition-all border border-gray-100 card-hover flex-1 max-w-sm mx-auto sm:mx-0"
-            >
-              <div className="w-14 h-14 rounded-xl bg-yellow-50 flex items-center justify-center text-3xl flex-shrink-0">🏚️</div>
-              <div className="text-left">
-                <h3 className="font-bold text-gray-900 font-display group-hover:text-brand-green transition-colors">Termites Control Services</h3>
-                <p className="text-gray-500 text-sm">Specialist termite inspection, treatment &amp; prevention</p>
-                <span className="text-brand-green text-xs font-semibold">termitescontrolservices.co.ke →</span>
               </div>
             </a>
           </div>
@@ -686,7 +672,7 @@ export default function HomePage() {
             We serve homes, offices and commercial properties across all Nairobi areas.
           </p>
           <p className="text-green-300 mb-10 text-sm">
-            📍 Argwings Kodhek Road, Rose Ave, Nairobi &nbsp;|&nbsp; ✉️ sales@pestraid.co.ke
+            📍 Argwings Kodhek Road, Rose Avenue, Nairobi &nbsp;|&nbsp; ✉️ sales@pestraid.co.ke
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:+254710907628" id="cta-call-now-btn" className="btn-yellow font-bold text-base px-10 py-4">

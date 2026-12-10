@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return { title: "Post Not Found" };
 
   return {
-    title: `${post.title} | Pestraid Cleaning Kenya Blog`,
+    title: post.title,
     description: post.excerpt,
     keywords: post.tags,
     alternates: {
@@ -176,8 +176,9 @@ export default async function BlogPostPage({ params }: Props) {
     },
     publisher: {
       "@type": "Organization",
-      name: "Pestraid Cleaning Kenya",
-      url: "https://pestraidcleaning.co.ke",
+      "@id": "https://pestraid.co.ke/#business",
+      name: "Pestraid Kenya",
+      url: "https://pestraid.co.ke/",
     },
     mainEntityOfPage: {
       "@type": "WebPage",
@@ -296,7 +297,7 @@ export default async function BlogPostPage({ params }: Props) {
                 Need Professional Cleaning in Nairobi?
               </h3>
               <p className="text-green-200 mb-6">
-                Pestraid Cleaning Kenya - Argwings Kodhek Road, Rose Ave, Nairobi.
+                Pestraid Cleaning Kenya - Argwings Kodhek Road, Rose Avenue, Nairobi.
                 Call us for a free quote!
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -370,20 +371,13 @@ export default async function BlogPostPage({ params }: Props) {
 
             {/* Sister Companies */}
             <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm">
-              <h3 className="font-bold text-base font-display mb-4 text-gray-900">Pestraid Kenya Group</h3>
+              <h3 className="font-bold text-base font-display mb-4 text-gray-900">Also from Pestraid Kenya</h3>
               <div className="space-y-3">
                 <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" id={`blog-sidebar-pestraid-${post.slug}`} className="flex items-center gap-3 hover:bg-brand-green-50 rounded-xl p-2 -m-2 transition-colors group">
                   <span className="text-xl">🐛</span>
                   <div>
                     <p className="font-semibold text-sm text-gray-900 group-hover:text-brand-green">Pestraid Kenya</p>
                     <p className="text-xs text-gray-400">Pest control services</p>
-                  </div>
-                </a>
-                <a href="https://www.termitescontrolservices.co.ke/" target="_blank" rel="noopener noreferrer" id={`blog-sidebar-termites-${post.slug}`} className="flex items-center gap-3 hover:bg-brand-green-50 rounded-xl p-2 -m-2 transition-colors group">
-                  <span className="text-xl">🏚️</span>
-                  <div>
-                    <p className="font-semibold text-sm text-gray-900 group-hover:text-brand-green">Termites Control Services</p>
-                    <p className="text-xs text-gray-400">Specialist termite control</p>
                   </div>
                 </a>
               </div>
