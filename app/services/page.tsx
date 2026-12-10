@@ -137,7 +137,6 @@ export default function ServicesPage() {
           </h1>
           <p className="text-xl text-green-100 max-w-2xl mx-auto">
             Comprehensive professional cleaning for every space in Nairobi.
-            Trusted by 500+ homes and businesses.
           </p>
         </div>
       </section>

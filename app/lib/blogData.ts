@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
 
 Living in Nairobi comes with unique cleaning challenges. Between the red dust from construction, vehicle emissions, and the high-traffic nature of most households, maintaining a truly clean home requires more effort than residents in less urban environments.
 
-At **Pestraid Cleaning Kenya**, we've cleaned hundreds of Nairobi homes and have developed a clear understanding of what frequency works best for different spaces.
+At **Pestraid Cleaning Kenya**, we've developed a clear understanding of what frequency works best for different spaces.
 
 ### Daily Cleaning Tasks (You Should Do These Yourself)
 
@@ -403,7 +403,7 @@ For large commercial projects, coordinate with your project manager to schedule 
 New buildings can attract pests during and after construction. Rodents, cockroaches, and termites are common in newly built structures. Before moving in:
 
 - Have a pest inspection done by Pestraid Kenya
-- Check for termite activity, especially in wooden structures - Termites Control Services specialises in this
+- Check for termite activity, especially in wooden structures
 - Treat as necessary before occupation
 
 ### Get a Quote for Post-Construction Cleaning in Nairobi
@@ -528,7 +528,7 @@ For pest control that's also environmentally responsible, check out our sister c
 
 October marks the start of Nairobi's short rains - a season that brings welcome relief from the dry heat but also introduces a host of cleaning challenges. Mud at the doorstep, mould in bathrooms, wet carpets, and increased pest activity all become concerns.
 
-As cleaning experts serving Nairobi since 2018, our team at Pestraid Cleaning Kenya has seen it all. Here are our top tips for keeping your home clean and hygienic during the rainy season.
+As cleaning experts serving Nairobi, our team at Pestraid Cleaning Kenya has seen it all. Here are our top tips for keeping your home clean and hygienic during the rainy season.
 
 ### Tip 1: Implement a Strict Door Mat System
 

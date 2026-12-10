@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About Us | A Pestraid Kenya Service",
   description:
-    "Pestraid Cleaning is the cleaning service of Pestraid Kenya. Professional cleaning services in Nairobi since 2018. Our mission, values, and team.",
+    "Pestraid Cleaning is the cleaning service of Pestraid Kenya. Professional cleaning services in Nairobi. Our mission, values, and team.",
   alternates: { canonical: "https://pestraidcleaning.co.ke/about" },
 };
 
@@ -21,15 +21,6 @@ const values = [
   { icon: "🌿", title: "Eco-Responsibility", desc: "We use environmentally safe products and sustainable practices to protect our planet." },
   { icon: "⭐", title: "Excellence", desc: "We hold ourselves to the highest standards of cleaning quality - always exceeding expectations." },
   { icon: "🤝", title: "Community", desc: "We invest in local talent and support the communities in which we operate across Nairobi." },
-];
-
-const milestones = [
-  { year: "2018", event: "Pestraid Cleaning founded as a division of Pestraid Kenya" },
-  { year: "2019", event: "Expanded to commercial office cleaning across Westlands and CBD" },
-  { year: "2020", event: "Launched carpet & upholstery specialist cleaning service" },
-  { year: "2021", event: "Surpassed 200 satisfied clients milestone" },
-  { year: "2022", event: "Introduced post-construction cleaning for developers" },
-  { year: "2024", event: "500+ happy clients and growing across Nairobi County" },
 ];
 
 export default function AboutPage() {
@@ -49,7 +40,7 @@ export default function AboutPage() {
           </h1>
           <p className="text-xl text-green-100 max-w-2xl mx-auto">
             A Pestraid Kenya service - delivering professional,
-            eco-friendly cleaning services since 2018.
+            eco-friendly cleaning services across Nairobi.
           </p>
         </div>
       </section>
@@ -70,16 +61,15 @@ export default function AboutPage() {
               </p>
               <p>
                 We recognised that clean, healthy spaces go hand-in-hand with
-                pest-free environments. So in 2018, we launched our dedicated
-                cleaning division to serve homeowners, businesses, and property
+                pest-free environments. So we launched a dedicated
+                cleaning service to serve homeowners, businesses, and property
                 developers across Nairobi with the same professionalism and
                 attention to detail our clients already loved.
               </p>
               <p>
-                Today, with over 500 satisfied clients and a team of 15+
-                professionally trained cleaners, we're proud to be one of
-                Nairobi's most trusted cleaning companies - based on Argwings
-                Kodhek Road, Rose Avenue, serving the entire city and beyond.
+                Today our professionally trained cleaners work from Pestraid
+                Kenya's office on Argwings Kodhek Road, Rose Avenue,
+                serving the entire city and beyond.
               </p>
             </div>
             <div className="mt-8 flex gap-4">
@@ -103,17 +93,17 @@ export default function AboutPage() {
             </div>
             {/* Floating badge */}
             <div className="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-5 flex items-center gap-4">
-              <div className="text-4xl font-bold text-brand-green-dark font-display">6+</div>
+              <div className="text-4xl font-bold text-brand-green-dark font-display">24/7</div>
               <div>
-                <div className="font-bold text-gray-900 text-sm">Years of Excellence</div>
+                <div className="font-bold text-gray-900 text-sm">Open Every Day</div>
                 <div className="text-gray-400 text-xs">in Nairobi, Kenya</div>
               </div>
             </div>
             <div className="absolute -top-6 -right-6 bg-brand-yellow rounded-2xl shadow-xl p-5 flex items-center gap-4">
-              <div className="text-4xl font-bold text-gray-900 font-display">500+</div>
+              <div className="text-4xl font-bold text-gray-900 font-display">Free</div>
               <div>
-                <div className="font-bold text-gray-900 text-sm">Happy Clients</div>
-                <div className="text-gray-700 text-xs">& counting</div>
+                <div className="font-bold text-gray-900 text-sm">Quotes</div>
+                <div className="text-gray-700 text-xs">no obligation</div>
               </div>
             </div>
           </div>
@@ -140,37 +130,6 @@ export default function AboutPage() {
                 <p className="text-gray-500 text-sm leading-relaxed">{v.desc}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Timeline */}
-      <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <div className="text-center mb-14">
-            <span className="section-tag mb-4">Our Journey</span>
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-3 font-display">
-              Growing with <span className="text-gradient">Nairobi</span>
-            </h2>
-          </div>
-          <div className="relative">
-            <div className="absolute left-6 sm:left-1/2 top-0 bottom-0 w-0.5 bg-brand-green-100 -translate-x-1/2" />
-            <div className="space-y-8">
-              {milestones.map((m, i) => (
-                <div
-                  key={m.year}
-                  className={`relative flex gap-6 sm:gap-0 ${i % 2 === 0 ? "sm:flex-row" : "sm:flex-row-reverse"}`}
-                >
-                  {/* Dot */}
-                  <div className="absolute left-6 sm:left-1/2 w-4 h-4 rounded-full bg-brand-green border-2 border-white shadow -translate-x-1/2 mt-4" />
-                  {/* Content */}
-                  <div className={`ml-12 sm:ml-0 sm:w-5/12 bg-brand-green-50 rounded-xl p-5 ${i % 2 === 0 ? "sm:mr-auto sm:pr-10" : "sm:ml-auto sm:pl-10"}`}>
-                    <span className="text-brand-green font-bold text-lg font-display">{m.year}</span>
-                    <p className="text-gray-700 text-sm mt-1">{m.event}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </section>

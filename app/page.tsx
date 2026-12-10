@@ -64,10 +64,10 @@ const services = [
 ];
 
 const stats = [
-  { value: "500+", label: "Happy Clients Served" },
-  { value: "6+", label: "Years of Experience" },
-  { value: "15+", label: "Trained Cleaning Experts" },
-  { value: "100%", label: "Satisfaction Guaranteed" },
+  { value: "24/7", label: "Open Every Day" },
+  { value: "Free", label: "No-Obligation Quotes" },
+  { value: "Vetted", label: "Trained Cleaning Staff" },
+  { value: "Free", label: "Re-clean If You're Not Happy" },
 ];
 
 const testimonials = [
@@ -121,7 +121,7 @@ const whyUs = [
   { icon: "⏰", title: "Flexible Scheduling", desc: "Morning, afternoon, evening or weekend appointments - we work around your busy schedule. One-off or regular contracts available for homes and businesses." },
   { icon: "💰", title: "Transparent, Competitive Pricing", desc: "No hidden costs. Get a detailed, itemised quote upfront with no surprises on the invoice. We offer great value without compromising on quality." },
   { icon: "🛡️", title: "Fully Insured Service", desc: "Our cleaning service is fully insured, giving you complete peace of mind. Your property and belongings are in safe hands with Pestraid Cleaning Kenya." },
-  { icon: "🏆", title: "Satisfaction Guaranteed", desc: "Not happy with any aspect of our clean? We'll come back and fix it - free of charge. Your complete satisfaction is our number one priority." },
+  { icon: "🏆", title: "Satisfaction Guaranteed", desc: "Not happy with any aspect of our clean? We'll come back and fix it - free of charge. Your satisfaction comes first." },
 ];
 
 const process = [
@@ -215,7 +215,7 @@ export default function HomePage() {
             neighbourhoods - homes, offices, carpets, sofas and post-construction sites.
           </p>
           <p className="text-base text-green-200 max-w-2xl mx-auto mb-10">
-            Trusted by <strong className="text-white">500+ clients</strong> across Kilimani, Westlands, Karen, Lavington, Parklands &amp; beyond.
+            Serving homes and businesses in Kilimani, Westlands, Karen, Lavington, Parklands &amp; beyond.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -285,14 +285,14 @@ export default function HomePage() {
                   <strong className="text-gray-900">Pestraid Cleaning Kenya</strong> is a professional cleaning company based on{" "}
                   <strong>Argwings Kodhek Road, Rose Avenue, Nairobi</strong>, proudly part of the{" "}
                   Pestraid Kenya.
-                  Since 2018, we have been delivering exceptional cleaning services to homes, offices, and commercial properties across all Nairobi neighbourhoods.
+                  We deliver professional cleaning services to homes, offices, and commercial properties across all Nairobi neighbourhoods.
                 </p>
                 <p>
-                  Our team of over <strong>15 trained, vetted cleaning professionals</strong> uses eco-friendly products and modern equipment to deliver consistently high standards.
+                  Our <strong>trained, vetted cleaning professionals</strong> use eco-friendly products and modern equipment to deliver consistently high standards.
                   Whether you need a one-off deep clean, regular domestic help, or a full post-construction clean for your new build, we have the expertise to get the job done right.
                 </p>
                 <p>
-                  We are proud of our <strong>100% satisfaction guarantee</strong> - if you are not completely happy, we come back and re-clean at no extra cost. That's the Pestraid promise.
+                  We offer a <strong>free re-clean</strong>: if you are not completely happy, we come back and re-clean at no extra cost. That's the Pestraid promise.
                 </p>
               </div>
               <div className="mt-8 flex flex-wrap gap-4">
@@ -444,8 +444,7 @@ export default function HomePage() {
               The Pestraid <span className="text-gradient">Difference</span>
             </h2>
             <p className="text-gray-500 max-w-2xl mx-auto text-lg">
-              Thousands of Nairobi homes and businesses choose Pestraid Cleaning Kenya every month.
-              Here's why we're Nairobi's most trusted cleaning company.
+              Here's why Nairobi homes and businesses choose Pestraid Cleaning Kenya.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -510,7 +509,7 @@ export default function HomePage() {
 
           <div className="mt-12 text-center">
             <a href="tel:+254710907628" id="testimonials-cta-btn" className="btn-yellow font-bold px-10 py-4 text-base">
-              Join 500+ Happy Clients - Call Now
+              Call Now for a Free Quote
             </a>
           </div>
         </div>
